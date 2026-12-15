@@ -10,4 +10,4 @@ EXPOSE 10000
 CMD mlflow server --host 0.0.0.0 --port ${PORT} \
     --backend-store-uri "sqlite:///file:/home/user/app/base/mlflow.db?mode=ro&uri=true" \
     --artifacts-destination /home/user/app/base/artefatos \
-    --allowed-hosts "*" --workers 1 --uvicorn-opts "--limit-concurrency 20"
+    --allowed-hosts "*" --workers 1 --cors-allowed-origins "https://pandora-mlflow.onrender.com"
