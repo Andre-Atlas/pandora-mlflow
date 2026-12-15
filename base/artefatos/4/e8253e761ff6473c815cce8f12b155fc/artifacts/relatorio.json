@@ -1,0 +1,55 @@
+{
+  "semente_314": {
+    "recall": 0.8936,
+    "fpr": 0.0216,
+    "fpr_max": 0.0333,
+    "fraudes": 47
+  },
+  "semente_101": {
+    "recall": 0.8537,
+    "fpr": 0.0222,
+    "fpr_max": 0.0423,
+    "fraudes": 41
+  },
+  "semente_202": {
+    "recall": 0.6512,
+    "fpr": 0.0178,
+    "fpr_max": 0.0305,
+    "fraudes": 43
+  },
+  "semente_303": {
+    "recall": 0.8864,
+    "fpr": 0.022,
+    "fpr_max": 0.0333,
+    "fraudes": 44
+  },
+  "semente_404": {
+    "recall": 0.8718,
+    "fpr": 0.0172,
+    "fpr_max": 0.0251,
+    "fraudes": 39
+  },
+  "semente_505": {
+    "recall": 0.8485,
+    "fpr": 0.0189,
+    "fpr_max": 0.0458,
+    "fraudes": 33
+  },
+  "semente_606": {
+    "recall": 0.871,
+    "fpr": 0.0206,
+    "fpr_max": 0.0414,
+    "fraudes": 62
+  },
+  "semente_707": {
+    "recall": 0.8039,
+    "fpr": 0.0191,
+    "fpr_max": 0.0369,
+    "fraudes": 51
+  },
+  "resumo": {
+    "recall_mediano": 0.86235,
+    "recall_minimo": 0.6512,
+    "fpr_max_persona": 0.0458
+  }
+}

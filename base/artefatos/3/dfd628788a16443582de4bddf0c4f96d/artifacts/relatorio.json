@@ -1,0 +1,209 @@
+{
+  "metas": {
+    "f1_macro_consumo": 0.85,
+    "recall_essencial": 0.9
+  },
+  "holdout_personas": {
+    "personas": [
+      "antonio_67",
+      "rosangela_43"
+    ],
+    "com_mcc": {
+      "linhas": 2337,
+      "f1_macro_consumo": 0.7945,
+      "f1_por_categoria": {
+        "MORADIA": 0.8,
+        "UTILIDADES": 0.9497,
+        "ALIMENTACAO": 0.9995,
+        "SAUDE": 0.9975,
+        "TRANSPORTE": 0.9589,
+        "EDUCACAO": 0.4706,
+        "LAZER": 1.0,
+        "COMPRAS_IMPULSO": 0.1795
+      },
+      "f1_macro_todas": 0.8521,
+      "recall_essencial": 0.9703,
+      "sensiveis": {
+        "APOSTAS_BETS": {
+          "linhas": 148,
+          "precisao": 1.0,
+          "recall": 1.0
+        },
+        "FRAUDE_SUSPEITA": {
+          "linhas": 27,
+          "precisao": 1.0,
+          "recall": 0.7037
+        }
+      }
+    },
+    "sem_mcc": {
+      "linhas": 2337,
+      "f1_macro_consumo": 0.9279,
+      "f1_por_categoria": {
+        "MORADIA": 0.9962,
+        "UTILIDADES": 0.9404,
+        "ALIMENTACAO": 0.998,
+        "SAUDE": 0.9975,
+        "TRANSPORTE": 0.9524,
+        "EDUCACAO": 1.0,
+        "LAZER": 1.0,
+        "COMPRAS_IMPULSO": 0.5385
+      },
+      "f1_macro_todas": 0.9342,
+      "recall_essencial": 0.9994,
+      "sensiveis": {
+        "APOSTAS_BETS": {
+          "linhas": 148,
+          "precisao": 1.0,
+          "recall": 1.0
+        },
+        "FRAUDE_SUSPEITA": {
+          "linhas": 27,
+          "precisao": 1.0,
+          "recall": 0.7037
+        }
+      }
+    }
+  },
+  "frases_fora_do_gerador": {
+    "linhas": 30,
+    "acuracia": 0.5667,
+    "erros": [
+      {
+        "descricao": "FATURA DE ENERGIA DA RESIDENCIA",
+        "esperada": "UTILIDADES",
+        "prevista": "TRANSFERENCIA"
+      },
+      {
+        "descricao": "TRANSFERENCIA PARA CASA DE PALPITES",
+        "esperada": "APOSTAS_BETS",
+        "prevista": "MORADIA"
+      },
+      {
+        "descricao": "RECARGA DE SALDO PLATAFORMA ESPORTIVA",
+        "esperada": "APOSTAS_BETS",
+        "prevista": "TRANSPORTE"
+      },
+      {
+        "descricao": "DEPOSITO EM SITE DE JOGOS ONLINE",
+        "esperada": "APOSTAS_BETS",
+        "prevista": "COMPRAS_IMPULSO"
+      },
+      {
+        "descricao": "SAQUE SUSPEITO EM TERMINAL DESCONHECIDO",
+        "esperada": "FRAUDE_SUSPEITA",
+        "prevista": "UTILIDADES"
+      },
+      {
+        "descricao": "TRANSFERENCIA PIX NAO AUTORIZADA",
+        "esperada": "FRAUDE_SUSPEITA",
+        "prevista": "TRANSPORTE"
+      },
+      {
+        "descricao": "COMPRA DE TITULOS FINANCEIROS",
+        "esperada": "INVESTIMENTO",
+        "prevista": "MORADIA"
+      },
+      {
+        "descricao": "APORTE MENSAL EM CORRETORA",
+        "esperada": "INVESTIMENTO",
+        "prevista": "TRANSPORTE"
+      },
+      {
+        "descricao": "RECARGA CARTAO DE ONIBUS",
+        "esperada": "TRANSPORTE",
+        "prevista": "DIVIDA_JUROS"
+      },
+      {
+        "descricao": "COMPRA DE FONE SEM FIO",
+        "esperada": "COMPRAS_IMPULSO",
+        "prevista": "SAUDE"
+      },
+      {
+        "descricao": "PEDIDO DE ACESSORIO POR APLICATIVO",
+        "esperada": "COMPRAS_IMPULSO",
+        "prevista": "SAUDE"
+      },
+      {
+        "descricao": "AQUISICAO DE ITEM DECORATIVO",
+        "esperada": "COMPRAS_IMPULSO",
+        "prevista": "SAUDE"
+      },
+      {
+        "descricao": "SESSAO DE FISIOTERAPIA",
+        "esperada": "SAUDE",
+        "prevista": "UTILIDADES"
+      }
+    ]
+  },
+  "atinge_metas_na_validacao_cruzada": false,
+  "ouro": {
+    "todos": {
+      "linhas": 516,
+      "acuracia": 0.8566,
+      "f1_macro": 0.6791,
+      "essencial_certo": 0.9012,
+      "recall_essencial": 0.9752
+    },
+    "corrigidos_pela_pessoa": {
+      "linhas": 137,
+      "acuracia": 0.8686,
+      "f1_macro": 0.6751,
+      "essencial_certo": 0.9489,
+      "recall_essencial": 0.9512
+    },
+    "fora_do_modelo": 13,
+    "confusoes_mais_comuns": [
+      {
+        "certa": "TRANSFERENCIA",
+        "prevista": "RENDA",
+        "vezes": 22
+      },
+      {
+        "certa": "INVESTIMENTO",
+        "prevista": "UTILIDADES",
+        "vezes": 12
+      },
+      {
+        "certa": "LAZER",
+        "prevista": "ALIMENTACAO",
+        "vezes": 9
+      },
+      {
+        "certa": "TRANSFERENCIA",
+        "prevista": "ALIMENTACAO",
+        "vezes": 5
+      },
+      {
+        "certa": "LAZER",
+        "prevista": "COMPRAS_IMPULSO",
+        "vezes": 4
+      },
+      {
+        "certa": "ALIMENTACAO",
+        "prevista": "INSUMO_MEI",
+        "vezes": 3
+      },
+      {
+        "certa": "TRANSFERENCIA",
+        "prevista": "TRANSPORTE",
+        "vezes": 3
+      },
+      {
+        "certa": "TRANSPORTE",
+        "prevista": "LAZER",
+        "vezes": 2
+      },
+      {
+        "certa": "LAZER",
+        "prevista": "INSUMO_MEI",
+        "vezes": 2
+      },
+      {
+        "certa": "SAUDE",
+        "prevista": "LAZER",
+        "vezes": 2
+      }
+    ]
+  }
+}
